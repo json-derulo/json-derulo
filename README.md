@@ -1,8 +1,25 @@
-### Hi there 👋
+# Hi, I'm Daniel 👋
 
-My name is Daniel and I'm a frontend developer from Germany. Angular is the framework I'm most experienced with. Also I'm passionate about code quality.
+I'm a frontend developer based in Stuttgart, Germany, with a 
+passion for building scalable, maintainable and accessible 
+web applications.
 
-[![JSON Derulo's StackOverflow](https://stackoverflow-badge.vercel.app/?userID=5470544)](https://stackoverflow.com/users/5470544)
+I've been working with Angular since 2015. Beyond building 
+features, I enjoy improving frontend architecture, developer 
+experience and the tools that help teams write better software.
 
-[![JSON Derulo's GitHub stats](https://github-readme-stats.vercel.app/api?username=json-derulo)](https://github.com/anuraghazra/github-readme-stats)
+## What I do
 
+- Build enterprise-scale web applications with Angular and TypeScript.
+- Develop reusable component libraries, shared tooling and design systems.
+- Work with monorepos and collaborate across multiple teams.
+- Support other developers through code reviews, mentoring and technical guidance.
+- Build and host custom websites as a freelancer.
+
+## Tech stack
+
+**Frontend:** Angular · TypeScript · RxJS · HTML · SCSS  
+**Tooling:** pnpm · Storybook · Vitest · oxlint
+**Full-stack & infrastructure:** Node.js · Astro · Payload CMS · Docker
+
+🌐 Learn more about me and my work at [danielkimmich.de](https://danielkimmich.de/).
