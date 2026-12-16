@@ -19,7 +19,7 @@ experience and the tools that help teams write better software.
 ## Tech stack
 
 **Frontend:** Angular · TypeScript · RxJS · HTML · SCSS  
-**Tooling:** pnpm · Storybook · Vitest · oxlint
+**Tooling:** pnpm · Storybook · Vitest · oxlint  
 **Full-stack & infrastructure:** Node.js · Astro · Payload CMS · Docker
 
 🌐 Learn more about me and my work at [danielkimmich.de](https://danielkimmich.de/).
